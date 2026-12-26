@@ -11,8 +11,7 @@
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/sections.css" />
     <link rel="stylesheet" href="css/projects.css" />
-    <link rel="stylesheet" href="css/sync-demo.css" />
-    <link rel="stylesheet" href="css/phone-demo.css" />
+    <link rel="stylesheet" href="css/budget-demo.css" />
     <link rel="stylesheet" href="css/dark.css" />
     <script src="js/theme.js"></script>
     <script>document.documentElement.classList.add("js");</script>
@@ -76,24 +75,7 @@
             <div class="links">
               <a class="pill" href="https://github.com/Sagnik-Das-03/BUDGET_APP" target="_blank" rel="noopener">View on GitHub</a>
             </div>
-            <fieldset class="showcase">
-              <legend>Choose a screen</legend>
-              <input type="radio" name="screen" id="screen-dashboard" checked />
-              <input type="radio" name="screen" id="screen-transactions" />
-              <input type="radio" name="screen" id="screen-recurring" />
-              <div class="tabs">
-                <label for="screen-dashboard">Dashboard</label>
-                <label for="screen-transactions">Transactions</label>
-                <label for="screen-recurring">Recurring</label>
-              </div>
-              <div class="laptop">
-                <div class="screen">
-                  <img src="./assets/projects/budget-tracker/dashboard.png" alt="Dashboard screen: what is left this month and the month-end forecast (demo data)" width="1400" height="900" loading="lazy" />
-                  <img src="./assets/projects/budget-tracker/transactions.png" alt="Transactions screen: a searchable list with filters and totals (demo data)" width="1400" height="900" loading="lazy" />
-                  <img src="./assets/projects/budget-tracker/recurring.png" alt="Recurring screen: bills, savings and income that repeat (demo data)" width="1400" height="900" loading="lazy" />
-                </div>
-              </div>
-            </fieldset>
+            <div class="demo" id="budget-demo"></div>
             <ul>
               <li><strong>Forecasts.</strong> Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions.</li>
               <li><strong>Sync.</strong> Two-way Google Sheets sync that shows conflicts instead of silently overwriting them.</li>
@@ -101,12 +83,9 @@
               <li><strong>Local AI.</strong> Optional AI features that run on small local models, with no cloud or API key.</li>
             </ul>
           </article>
-          <article class="tile sync reveal" id="sync-demo"></article>
-          <article class="tile sync reveal" id="phone-demo"></article>
 
           <!-- Cards come from js/projects.js: add new projects there -->
-          <div class="grid" id="projects-main"></div>
-          <div class="grid grid-small" id="projects-more"></div>
+          <div id="project-groups"></div>
           <noscript><p>See all projects on <a href="https://github.com/Sagnik-Das-03">GitHub</a>.</p></noscript>
         </div>
       </section>
@@ -188,8 +167,7 @@
     <script src="js/slideshow.js"></script>
     <script src="js/projects.js"></script>
     <script src="js/project-cards.js"></script>
-    <script src="js/sync-demo.js"></script>
-    <script src="js/phone-demo.js"></script>
+    <script src="js/budget-demo.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

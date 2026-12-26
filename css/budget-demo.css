@@ -1,26 +1,15 @@
-/* Google Sheets sync slideshow (js/sync-demo.js) */
-.sync {
-  align-items: center;
-  margin-top: 1.25rem;
-  padding: clamp(2.25rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 4rem);
-  text-align: center;
-}
-
-.sync h3 {
-  font-size: clamp(1.75rem, 4vw, 2.5rem);
-}
-
-.sync .tabs {
-  margin: 1.5rem 0 2rem;
-}
-
-/* Slides share one spot and fade between each other */
-.sync-stage {
-  display: grid;
+/* Budget Tracker's slideshow (js/budget-demo.js) */
+.demo {
+  margin: 1.5rem 0 3rem;
   width: 100%;
 }
 
-.sync-slide {
+/* Layers share one spot and fade between each other */
+.stack {
+  display: grid;
+}
+
+.stack > * {
   grid-area: 1 / 1;
   min-width: 0;
   opacity: 0;
@@ -28,21 +17,81 @@
   visibility: hidden;
 }
 
-.sync-slide.active {
+.stack > .active {
   opacity: 1;
-  visibility: visible;
+  visibility: inherit;
 }
 
-.sync h4 {
+.views {
+  align-items: center;
+}
+
+.demo h4 {
   font-size: 1.25rem;
   font-weight: 600;
   letter-spacing: -0.02em;
 }
 
-.sync-slide p {
-  margin: 0.35rem 0 1.5rem;
+.demo .caption p {
+  font-size: 1rem;
+  margin: 0.35rem auto 1.75rem;
 }
 
+.demo .tabs {
+  margin-bottom: 1rem;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.steps button {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+  letter-spacing: inherit;
+  margin: 0 0.6rem;
+  padding: 0.35rem 0.15rem;
+  transition: color 300ms var(--ease), border-color 300ms var(--ease);
+}
+
+.steps button[aria-current="true"] {
+  border-color: var(--link);
+  color: var(--text);
+}
+
+/* Laptop, with a phone beside it */
+.devices {
+  align-items: center;
+  display: flex;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  justify-content: center;
+  width: 100%;
+}
+
+.devices .laptop {
+  flex: 1;
+  margin: 0;
+  max-width: 46rem;
+}
+
+.devices .phone {
+  flex: none;
+  margin: 4px 0;
+  width: 14rem;
+}
+
+.devices .screen img.active {
+  opacity: 1;
+}
+
+/* The app and the Sheet side by side */
 .sync-panes {
   align-items: center;
   display: grid;
@@ -174,12 +223,35 @@
   padding: 0.35rem 0.9rem;
 }
 
-.sync .note {
+.demo .note {
   font-size: 0.8rem;
-  margin: 1rem 0 0;
+  margin: 1rem auto 0;
+}
+
+@media (max-width: 900px) {
+  .pane .id {
+    display: none;
+  }
 }
 
 @media (max-width: 760px) {
+  /* The phone stands in front of the laptop's corner */
+  .devices:has(.phone) {
+    padding-bottom: 9rem;
+    position: relative;
+  }
+
+  .devices .laptop {
+    max-width: none;
+  }
+
+  .devices .phone {
+    bottom: 0;
+    position: absolute;
+    right: 0;
+    width: 9.5rem;
+  }
+
   .sync-panes {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -188,9 +260,5 @@
     height: 1.75rem;
     line-height: 1.75rem;
     transform: rotate(90deg);
-  }
-
-  .pane .id {
-    display: none;
   }
 }

@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browse
 
 ## Add a project
 
-Copy an entry in `js/projects.js` and fill it in:
+Copy an entry in its group in `js/projects.js` and fill it in:
 
 ```js
 {
@@ -19,7 +19,7 @@ Copy an entry in `js/projects.js` and fill it in:
 },
 ```
 
-Pick one kind of picture, or none for a small card at the bottom:
+Pick one kind of picture, or none for a small card at the bottom of the group:
 
 | Card | Fields | Files in `assets/projects/` |
 |---|---|---|
@@ -39,14 +39,12 @@ Pick one kind of picture, or none for a small card at the bottom:
 | `js/project-cards.js` | Builds the cards from that list |
 | `js/slideshow.js` | Autoplay shared by every slideshow |
 | `js/theme.js` | Light and dark mode |
-| `js/sync-demo.js` | Google Sheets sync slideshow |
-| `js/phone-demo.js` | Budget Tracker's phone queue slideshow |
+| `js/budget-demo.js` | Budget Tracker's slideshow: desktop, Google Sheets and phone |
 | `js/main.js` | Phone menu and scroll fades |
 | `css/base.css` | Colours, type, links and transitions |
 | `css/sections.css` | Menu, top section, About, Research, Skills and Contact |
 | `css/projects.css` | Project cards and the laptop frame |
-| `css/sync-demo.css` | Slideshow |
-| `css/phone-demo.css` | Phone queue slideshow |
+| `css/budget-demo.css` | Budget Tracker's slideshow |
 | `css/dark.css` | Dark mode colours |
 | `assets/profile/` | Photos |
 | `assets/projects/` | Project pictures |
