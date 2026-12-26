@@ -82,6 +82,21 @@
               <li><strong>Import.</strong> Reads CSV and PDF bank statements.</li>
               <li><strong>Local AI.</strong> Optional AI features that run on small local models, with no cloud or API key.</li>
             </ul>
+            <section class="story" aria-label="How I built Budget Tracker">
+              <h4>The story behind it</h4>
+              <div>
+                <h5>The problem</h5>
+                <p>I wanted my bank data to stay on my own computer, and still be able to edit it in a spreadsheet. So the app keeps everything in a local database and syncs both ways with Google Sheets.</p>
+              </div>
+              <div>
+                <h5>The hardest bug</h5>
+                <p>If I edited a transaction while it was being sent to Google, it was marked as synced with the old version. Now the app remembers exactly what it sent, and an edit made meanwhile goes out next time.</p>
+              </div>
+              <div>
+                <h5>What I chose</h5>
+                <p>When the app and the Sheet both change, the newest edit doesn't just win. I see both versions and pick one. With money, a wrong automatic choice is worse than an extra click.</p>
+              </div>
+            </section>
           </article>
 
           <!-- Cards come from js/projects.js: add new projects there -->
