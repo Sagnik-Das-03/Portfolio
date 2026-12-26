@@ -72,11 +72,6 @@ const PROJECTS = [
     github: "https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI",
   },
   {
-    title: "Event Platform Server",
-    summary: "Backend for an event ticketing system, built with Ktor, MongoDB and Koin",
-    github: "https://github.com/Sagnik-Das-03/EventPlatformServer",
-  },
-  {
     title: "ASDATA",
     summary: "Education website built with HTML, CSS and JavaScript",
     github: "https://github.com/Sagnik-Das-03/ASDATA",
