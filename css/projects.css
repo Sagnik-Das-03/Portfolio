@@ -178,6 +178,21 @@
   margin-top: 1.25rem;
 }
 
+/* A card alone in the last row sits in the middle */
+@media (min-width: 1001px) {
+  #projects-main .tile:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1000px) {
+  #projects-main .tile:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.625rem);
+  }
+}
+
 .grid-small {
   grid-template-columns: repeat(4, 1fr);
 }
