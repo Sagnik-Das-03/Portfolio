@@ -8,6 +8,10 @@
  * title    name on the card
  * summary  one sentence
  * image    file name in assets/projects/. Leave it out for a small card
+ * folder   folder in assets/projects/ with slideshow pictures: 1.webp, 2.webp...
+ * screens  how many of them there are, if they are phone screenshots. They play
+ *          in a phone frame, and the folder needs the app's icon.webp too
+ * pictures how many of them there are, if they are square pictures
  * github   link to the repo (optional)
  * demo     link to a video or live site (optional)
  */
@@ -15,40 +19,46 @@ const PROJECTS = [
   {
     title: "Satellite Segmentation",
     summary: "Land cover segmentation with U‑Net and smooth patch blending, reaching 70% IoU",
-    image: "satellite-segmentation.png",
+    folder: "satellite-segmentation",
+    pictures: 6,
     github: "https://github.com/Sagnik-Das-03/Unet-LandCover",
   },
   {
     title: "PalateCraft",
     summary: "Android recipe app with Jetpack Compose, Retrofit and offline storage",
-    image: "palatecraft.png",
+    folder: "palatecraft",
+    screens: 5,
     github: "https://github.com/Sagnik-Das-03/RecipeApp",
     demo: "https://youtu.be/yFjcq3KP9xM?feature=shared",
   },
   {
     title: "Weather App",
-    summary: "Android weather app in Kotlin and Jetpack Compose",
-    image: "weather-app.png",
+    summary: "Android weather app with city search, in Kotlin and Jetpack Compose",
+    folder: "weather-app",
+    screens: 6,
     github: "https://github.com/Sagnik-Das-03/WeatherApp",
     demo: "https://youtu.be/DyCkm0jojz4",
   },
   {
     title: "MapME",
     summary: "Android app for saving places as markers with the Google Maps API",
-    image: "mapme.png",
+    folder: "mapme",
+    screens: 4,
     github: "https://github.com/Sagnik-Das-03/MAP-ME",
     demo: "https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB",
   },
   {
     title: "PokeDex",
     summary: "Pokémon guide for Android in Kotlin and Jetpack Compose",
-    image: "pokedex.png",
+    folder: "pokedex",
+    screens: 4,
     demo: "https://youtu.be/ybu5BGKpWrw",
   },
   {
     title: "Num Converter",
     summary: "Number conversion app for Android",
-    image: "num-converter.png",
+    folder: "num-converter",
+    screens: 4,
     demo: "https://youtu.be/fpLuS9lf7gI",
   },
   {

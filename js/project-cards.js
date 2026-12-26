@@ -11,7 +11,29 @@ function projectLink(text, url, title) {
   return link;
 }
 
-function projectCard({ title, summary, image, github, demo }) {
+// Fades through assets/projects/<folder>/1.webp, 2.webp, ... in a phone frame or on their own
+function projectSlides({ title, folder, screens, pictures }, index) {
+  const frame = document.createElement("div");
+  frame.className = screens ? "slides phone" : "slides";
+  frame.setAttribute("role", "img");
+  frame.setAttribute("aria-label", screens ? `Screens from ${title}` : `Results from ${title}`);
+  const slides = Array.from({ length: screens || pictures }, (_, i) => {
+    const slide = document.createElement("img");
+    slide.loading = "lazy";
+    slide.alt = "";
+    slide.width = screens ? 540 : 840;
+    slide.height = screens ? 1088 : 840;
+    slide.src = `./assets/projects/${folder}/${i + 1}.webp`;
+    return slide;
+  });
+  frame.append(...slides);
+  // Neighbouring cards change at slightly different moments
+  slideshow(frame, slides, { seconds: 3.5, delay: (index % 3) * 0.8, threshold: 0.3 });
+  return frame;
+}
+
+function projectCard(project, index) {
+  const { title, summary, image, folder, screens, pictures, github, demo } = project;
   const card = document.createElement("article");
   card.className = "tile reveal";
 
@@ -23,9 +45,20 @@ function projectCard({ title, summary, image, github, demo }) {
   links.className = "links";
   if (github) links.append(projectLink("GitHub", github, title));
   if (demo) links.append(projectLink("Live Demo", demo, title));
+  if (screens) {
+    const icon = document.createElement("img");
+    icon.className = "card-icon";
+    icon.alt = "";
+    icon.width = 192;
+    icon.height = 192;
+    icon.src = `./assets/projects/${folder}/icon.webp`;
+    card.append(icon);
+  }
   card.append(heading, text, links);
 
-  if (image) {
+  if (screens || pictures) {
+    card.append(projectSlides(project, index));
+  } else if (image) {
     const picture = document.createElement("img");
     picture.loading = "lazy";
     picture.alt = "";
@@ -37,5 +70,6 @@ function projectCard({ title, summary, image, github, demo }) {
   return card;
 }
 
-document.querySelector("#projects-main").append(...PROJECTS.filter((p) => p.image).map(projectCard));
-document.querySelector("#projects-more").append(...PROJECTS.filter((p) => !p.image).map(projectCard));
+const isLarge = (project) => project.image || project.screens || project.pictures;
+document.querySelector("#projects-main").append(...PROJECTS.filter(isLarge).map(projectCard));
+document.querySelector("#projects-more").append(...PROJECTS.filter((p) => !isLarge(p)).map(projectCard));

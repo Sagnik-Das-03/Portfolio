@@ -83,32 +83,9 @@
 
   const tabs = [...root.querySelectorAll(".tabs button")];
   const panels = [...root.querySelectorAll(".sync-slide")];
-  let current = 0;
-  let visible = false;
-  let timer;
-
-  function schedule() {
-    clearTimeout(timer);
-    // Waits while someone is using the steps with the keyboard
-    if (visible && !root.querySelector(":focus-visible")) timer = setTimeout(() => show((current + 1) % slides.length), SECONDS_PER_SLIDE * 1000);
-  }
-
-  function show(index) {
-    current = index;
-    tabs.forEach((tab, i) => tab.setAttribute("aria-current", i === index));
-    panels.forEach((panel, i) => panel.classList.toggle("active", i === index));
-    schedule();
-  }
-
+  const show = slideshow(root, panels, {
+    seconds: SECONDS_PER_SLIDE,
+    onChange: (index) => tabs.forEach((tab, i) => tab.setAttribute("aria-current", i === index)),
+  });
   tabs.forEach((tab, i) => tab.addEventListener("click", () => show(i)));
-  root.addEventListener("focusin", schedule);
-  root.addEventListener("focusout", () => setTimeout(schedule));
-
-  // Only runs while it is on screen
-  new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
-    schedule();
-  }, { threshold: 0.4 }).observe(root);
-
-  show(0);
 }

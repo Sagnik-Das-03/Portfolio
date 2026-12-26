@@ -39,6 +39,39 @@ nav a {
   display: flex;
   gap: 0.125rem;
   list-style: none;
+  margin-left: auto;
+}
+
+.theme-btn {
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  color: var(--text);
+  cursor: pointer;
+  height: 2.5rem;
+  margin-left: 0.25rem;
+  order: 1;
+  padding: 0.6rem;
+  transition: background 300ms var(--ease);
+  width: 2.5rem;
+}
+
+.theme-btn:hover {
+  background: rgba(70, 75, 130, 0.08);
+}
+
+.theme-btn svg {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+[data-theme="dark"] .moon,
+:root:not([data-theme="dark"]) .sun {
+  display: none;
 }
 
 #menu a {
@@ -285,6 +318,11 @@ footer {
 @media (max-width: 760px) {
   .menu-btn {
     display: block;
+    order: 2;
+  }
+
+  .theme-btn {
+    margin-left: auto;
   }
 
   #menu {
