@@ -27,7 +27,7 @@ Pick one kind of picture, or none for a small card at the bottom of the group:
 | Square slideshow | `folder`, `pictures` (how many) | `my-app/1.webp`, `2.webp`... at 840 × 840 |
 | One picture | `image: "my-app.png"` | `my-app.png`, square |
 
-`github` and `demo` are optional.
+`github`, `demo` and `paper` are optional links.
 
 ## Files
 

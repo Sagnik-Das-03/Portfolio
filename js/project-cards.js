@@ -33,7 +33,7 @@ function projectSlides({ title, folder, screens, pictures }, index) {
 }
 
 function projectCard(project, index) {
-  const { title, summary, image, folder, screens, pictures, github, demo } = project;
+  const { title, summary, image, folder, screens, pictures, github, demo, paper } = project;
   const card = document.createElement("article");
   card.className = "tile reveal";
 
@@ -45,6 +45,7 @@ function projectCard(project, index) {
   links.className = "links";
   if (github) links.append(projectLink("GitHub", github, title));
   if (demo) links.append(projectLink("Live Demo", demo, title));
+  if (paper) links.append(projectLink("Paper", paper, title));
   if (screens) {
     const icon = document.createElement("img");
     icon.className = "card-icon";
@@ -79,12 +80,32 @@ function projectGrid(projects, className) {
   return grid;
 }
 
-for (const { name, projects } of PROJECT_GROUPS) {
+// Shows or hides the cards after the first ones. projects.css decides how many those are
+function showMoreButton(label, grid, heading) {
+  grid.classList.add("collapsed");
+  const button = document.createElement("button");
+  button.className = "show-more";
+  button.type = "button";
+  button.textContent = label;
+  button.setAttribute("aria-expanded", "false");
+  button.addEventListener("click", () => {
+    const collapsed = grid.classList.toggle("collapsed");
+    button.textContent = collapsed ? label : "Show fewer";
+    button.setAttribute("aria-expanded", String(!collapsed));
+    // The page just got much shorter, so go back to the top of the group
+    if (collapsed) heading.scrollIntoView({ block: "start" });
+  });
+  return button;
+}
+
+for (const { name, showMore, projects } of PROJECT_GROUPS) {
   const heading = document.createElement("h3");
   heading.className = "group-title reveal";
   heading.textContent = name;
   const small = projects.filter((project) => !isLarge(project));
   const group = document.querySelector("#project-groups");
-  group.append(heading, projectGrid(projects.filter(isLarge), "grid"));
+  const grid = projectGrid(projects.filter(isLarge), "grid");
+  group.append(heading, grid);
+  if (showMore) group.append(showMoreButton(showMore, grid, heading));
   if (small.length) group.append(projectGrid(small, "grid grid-small"));
 }

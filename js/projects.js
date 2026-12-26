@@ -5,6 +5,9 @@
  *   1. Save a square picture as assets/projects/<name>.png (optional)
  *   2. Copy an entry in its group below and fill it in
  *
+ * A group with a showMore label starts with its first row or two of cards, and
+ * a button with that label shows the rest. So put the strongest projects first.
+ *
  * title    name on the card
  * summary  one sentence
  * image    file name in assets/projects/. Leave it out for a small card
@@ -14,6 +17,7 @@
  * pictures how many of them there are, if they are square pictures
  * github   link to the repo (optional)
  * demo     link to a video or live site (optional)
+ * paper    link to a published paper (optional)
  */
 const PROJECT_GROUPS = [
   {
@@ -21,17 +25,18 @@ const PROJECT_GROUPS = [
     projects: [
       {
         title: "Satellite Segmentation",
-        summary: "Land cover segmentation with U‑Net and smooth patch blending, reaching 70% IoU",
+        summary: "Land cover segmentation with U‑Net and smooth patch blending, in TensorFlow",
         folder: "satellite-segmentation",
         pictures: 6,
         github: "https://github.com/Sagnik-Das-03/Unet-LandCover",
       },
       {
         title: "GAN U‑Net Experiments",
-        summary: "Combining GANs and attention U‑Nets for lung segmentation, in TensorFlow",
+        summary: "Lung CT segmentation with GANs and U‑Nets, published in a Springer journal",
         folder: "gan-unet",
         pictures: 6,
         github: "https://github.com/Sagnik-Das-03/UnetGanModelsExperiments",
+        paper: "https://doi.org/10.1007/s40031-025-01203-6",
       },
       {
         title: "Digit Recognition API",
@@ -44,6 +49,7 @@ const PROJECT_GROUPS = [
   },
   {
     name: "Android Apps",
+    showMore: "Show more apps",
     projects: [
       {
         title: "PalateCraft",
