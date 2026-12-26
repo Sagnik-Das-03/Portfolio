@@ -52,6 +52,7 @@ const PROJECTS = [
     summary: "Pokémon guide for Android in Kotlin and Jetpack Compose",
     folder: "pokedex",
     screens: 4,
+    github: "https://github.com/Sagnik-Das-03/PokeDex",
     demo: "https://youtu.be/ybu5BGKpWrw",
   },
   {
@@ -59,6 +60,7 @@ const PROJECTS = [
     summary: "Number conversion app for Android",
     folder: "num-converter",
     screens: 4,
+    github: "https://github.com/Sagnik-Das-03/NumConverter",
     demo: "https://youtu.be/fpLuS9lf7gI",
   },
   {
