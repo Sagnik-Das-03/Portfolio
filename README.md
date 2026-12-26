@@ -40,11 +40,13 @@ Pick one kind of picture, or none for a small card at the bottom:
 | `js/slideshow.js` | Autoplay shared by every slideshow |
 | `js/theme.js` | Light and dark mode |
 | `js/sync-demo.js` | Google Sheets sync slideshow |
+| `js/phone-demo.js` | Budget Tracker's phone queue slideshow |
 | `js/main.js` | Phone menu and scroll fades |
 | `css/base.css` | Colours, type, links and transitions |
 | `css/sections.css` | Menu, top section, About, Research, Skills and Contact |
 | `css/projects.css` | Project cards and the laptop frame |
 | `css/sync-demo.css` | Slideshow |
+| `css/phone-demo.css` | Phone queue slideshow |
 | `css/dark.css` | Dark mode colours |
 | `assets/profile/` | Photos |
 | `assets/projects/` | Project pictures |
