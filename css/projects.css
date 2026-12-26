@@ -143,6 +143,32 @@
   font-weight: 600;
 }
 
+.story {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 1.75rem 2.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 3rem;
+  padding: 2.75rem 0 0;
+  text-align: left;
+}
+
+.story h4 {
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  grid-column: 1 / -1;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+.story h5 {
+  font-size: 1.05rem;
+}
+
+.story p {
+  font-size: 0.95rem;
+  margin: 0.4rem 0 0;
+}
+
 .group-title {
   font-size: clamp(1.6rem, 3.5vw, 2.25rem);
   letter-spacing: -0.03em;
@@ -310,6 +336,10 @@
 }
 
 @media (max-width: 1000px) {
+  .story {
+    grid-template-columns: 1fr;
+  }
+
   .grid,
   .featured > ul {
     grid-template-columns: repeat(2, 1fr);
