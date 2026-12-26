@@ -135,3 +135,9 @@
     box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
   }
 }
+
+/* These two logos are drawn in dark ink */
+[data-theme="dark"] #skills img[src$="flask.svg"],
+[data-theme="dark"] #skills img[src$="aws.svg"] {
+  filter: brightness(0) invert(1);
+}
