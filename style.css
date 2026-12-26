@@ -504,20 +504,30 @@ footer {
   }
 }
 
+/* Reduced motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
+  .hero > * {
+    animation-name: fade;
   }
 
-  .js .reveal {
-    opacity: 1;
+  .js .reveal,
+  #menu,
+  .grid .tile:hover img,
+  .more:hover::after {
     transform: none;
+  }
+
+  .menu-btn span {
+    transition: none;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
   }
 }
