@@ -34,6 +34,7 @@ Pick one kind of picture, or none for a small card at the bottom:
 | Path | What it holds |
 |---|---|
 | `index.html` | Page text and the featured project |
+| `assets/skills/` | Logos for the Skills list in `index.html` |
 | `js/projects.js` | The list of projects |
 | `js/project-cards.js` | Builds the cards from that list |
 | `js/slideshow.js` | Autoplay shared by every slideshow |

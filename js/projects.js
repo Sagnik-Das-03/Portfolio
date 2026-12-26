@@ -66,16 +66,22 @@ const PROJECTS = [
   {
     title: "GAN U‑Net Experiments",
     summary: "Combining GANs and attention U‑Nets for lung segmentation, in TensorFlow",
+    folder: "gan-unet",
+    pictures: 6,
     github: "https://github.com/Sagnik-Das-03/UnetGanModelsExperiments",
   },
   {
     title: "Digit Recognition API",
     summary: "Flask API that predicts a handwritten digit from an uploaded image",
+    folder: "digit-api",
+    pictures: 6,
     github: "https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI",
   },
   {
     title: "ASDATA",
     summary: "Education website built with HTML, CSS and JavaScript",
+    folder: "asdata",
+    pictures: 4,
     github: "https://github.com/Sagnik-Das-03/ASDATA",
     demo: "https://sagnik-das-03.github.io/ASDATA/Home/homepage.html",
   },

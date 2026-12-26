@@ -16,7 +16,7 @@ function projectSlides({ title, folder, screens, pictures }, index) {
   const frame = document.createElement("div");
   frame.className = screens ? "slides phone" : "slides";
   frame.setAttribute("role", "img");
-  frame.setAttribute("aria-label", screens ? `Screens from ${title}` : `Results from ${title}`);
+  frame.setAttribute("aria-label", screens ? `Screens from ${title}` : `Pictures from ${title}`);
   const slides = Array.from({ length: screens || pictures }, (_, i) => {
     const slide = document.createElement("img");
     slide.loading = "lazy";
