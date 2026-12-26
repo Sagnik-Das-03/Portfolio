@@ -2,451 +2,165 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sagnik Das | Software Engineer</title>
     <meta name="description" content="Sagnik Das, software engineer building backend services and AI-powered applications." />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600&display=swap" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/sync-demo.css" />
+    <link rel="stylesheet" href="css/dark.css" />
+    <script src="js/theme.js"></script>
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
-    <nav id="desktop-nav">
-      <div class="logo">Sagnik Das</div>
-      <div>
-        <ul class="nav-links">
+    <header>
+      <nav aria-label="Main">
+        <a class="logo" href="#top">Sagnik Das</a>
+        <button class="theme-btn" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
+        </button>
+        <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span>
+        </button>
+        <ul id="menu">
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Sagnik Das</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#research" onclick="toggleMenu()">Research</a></li>
-          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="Sagnik Das" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Sagnik Das</h1>
-        <p class="section__text__p2">Software Engineer, Backend &amp; AI</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="location.href='./#projects'"
-          >
-            My Work
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/sagnik-das03'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/Sagnik-Das-03'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container_override">
-          <img
-            src="./assets/profile-pic-2.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>Software Engineer<br />Backend &amp; AI</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.Tech in Computer Science and Engineering<br />Dr. B. C. Roy Engineering College, 2021 – 2025<br />CGPA 8.60</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              I'm a software engineer who builds full-stack Python apps, image segmentation models and native Android apps. My main project right now is Budget Tracker, a personal finance app that runs on your own computer. I also co-wrote a published paper on segmenting lung CT scans.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My</p>
-      <h1 class="title">Projects</h1>
-      <div class="details-container color-container featured">
-        <img src="./assets/budget-tracker.png" alt="Budget Tracker dashboard with made-up demo data" class="featured-img" />
-        <div>
-          <h2 class="experience-sub-title project-title">Budget Tracker</h2>
-          <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
-          <ul>
-            <li>Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions</li>
-            <li>Two-way Google Sheets sync that shows conflicts instead of silently overwriting them</li>
-            <li>CSV and PDF bank statement import</li>
-            <li>Optional AI features that run on small local models, with no cloud or API key</li>
-          </ul>
-          <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/BUDGET_APP', '_blank')"
-              >
-                Github
-              </button>
-            </div>
-        </div>
-      </div>
-      <div class="projects-grid">
-          <div class="details-container color-container">
-            <img src="./assets/project-7.png" alt="Satellite Segmentation" class="project-img" />
-            <h2 class="experience-sub-title project-title">Satellite Segmentation</h2>
-            <p class="project-desc">Land cover segmentation with U&#8209;Net and smooth patch blending, reaching 70% IoU</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/Unet-LandCover', '_blank')"
-              >
-                Github
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img src="./assets/project-2.png" alt="PalateCraft" class="project-img" />
-            <h2 class="experience-sub-title project-title">PalateCraft</h2>
-            <p class="project-desc">Android recipe app with Jetpack Compose, Retrofit and offline storage</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/RecipeApp', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/yFjcq3KP9xM?feature=shared', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img src="./assets/project-4.png" alt="Weather App" class="project-img" />
-            <h2 class="experience-sub-title project-title">Weather App</h2>
-            <p class="project-desc">Android weather app in Kotlin and Jetpack Compose</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/WeatherApp', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/DyCkm0jojz4', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img src="./assets/project-5.png" alt="PokeDex" class="project-img" />
-            <h2 class="experience-sub-title project-title">PokeDex</h2>
-            <p class="project-desc">Pokémon guide for Android in Kotlin and Jetpack Compose</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/ybu5BGKpWrw', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img src="./assets/project-6.png" alt="MapME" class="project-img" />
-            <h2 class="experience-sub-title project-title">MapME</h2>
-            <p class="project-desc">Android app for saving places as markers with the Google Maps API</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/MAP-ME', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img src="./assets/project-3.png" alt="Num Converter" class="project-img" />
-            <h2 class="experience-sub-title project-title">Num Converter</h2>
-            <p class="project-desc">Number conversion app for Android</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/fpLuS9lf7gI', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img src="./assets/project-1.png" alt="ASDATA" class="project-img" />
-            <h2 class="experience-sub-title project-title">ASDATA</h2>
-            <p class="project-desc">Education website built with HTML, CSS and JavaScript</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/ASDATA', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://sagnik-das-03.github.io/ASDATA/Home/homepage.html', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-      </div>
-      <div class="projects-grid">
-          <div class="details-container color-container">
-            <h2 class="experience-sub-title project-title">GAN U-Net Experiments</h2>
-            <p class="project-desc">Combining GANs and attention U-Nets for lung segmentation, in TensorFlow</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/UnetGanModelsExperiments', '_blank')"
-              >
-                Github
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <h2 class="experience-sub-title project-title">Digit Recognition API</h2>
-            <p class="project-desc">Flask API that predicts a handwritten digit from an uploaded image</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI', '_blank')"
-              >
-                Github
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <h2 class="experience-sub-title project-title">Event Platform Server</h2>
-            <p class="project-desc">Backend for an event ticketing system, built with Ktor, MongoDB and Koin</p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/EventPlatformServer', '_blank')"
-              >
-                Github
-              </button>
-            </div>
-          </div>
-      </div>
-    </section>
-    <section id="research">
-      <p class="section__text__p1">Published</p>
-      <h1 class="title">Research</h1>
-      <div class="details-container publication">
-        <h3><a href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</a></h3>
-          <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal</p>
-          <p>Journal of The Institution of Engineers (India): Series B, 2025</p>
-      </div>
-    </section>
-    <section id="skills">
-      <p class="section__text__p1">What I Work With</p>
-      <h1 class="title">Skills</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend &amp; Data</h2>
-            <div class="article-container">
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Python</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>SQL</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>FastAPI</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Flask</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>PostgreSQL</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Redis</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>MongoDB</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>ClickHouse</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Docker</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>AWS Bedrock</h3>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">ML, Android &amp; Tools</h2>
-            <div class="article-container">
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>TensorFlow</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>OpenCV</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Kotlin</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Jetpack Compose</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Java</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>React</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>TypeScript</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>JavaScript</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>HTML &amp; CSS</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Git</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Postman</h3>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:sagnik07das@gmail.com">sagnik07das@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/sagnik-das03">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
       </nav>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <img src="./assets/profile/portrait.png" alt="Sagnik Das" width="317" height="317" />
+        <h1>Sagnik Das</h1>
+        <p class="lead">Software Engineer, Backend &amp; AI</p>
+        <div class="links">
+          <a class="pill" href="#projects">My Work</a>
+          <a class="more" href="https://github.com/Sagnik-Das-03" target="_blank" rel="noopener">GitHub</a>
+          <a class="more" href="https://www.linkedin.com/in/sagnik-das03" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="wrap about">
+          <img class="reveal" src="./assets/profile/campus.png" alt="Sagnik Das on campus" width="720" height="720" loading="lazy" />
+          <div class="reveal">
+            <h2>About Me</h2>
+            <p class="statement">
+              I build full-stack Python apps, image segmentation models and native Android apps.
+            </p>
+            <p>
+              My main project right now is Budget Tracker, a personal finance app that runs on your own computer. I also co-wrote a published paper on segmenting lung CT scans.
+            </p>
+            <h3>Education</h3>
+            <p>B.Tech in Computer Science and Engineering<br />Dr. B. C. Roy Engineering College, 2021 – 2025<br />CGPA 8.60</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="wrap">
+          <h2 class="reveal">Projects</h2>
+          <article class="tile featured reveal">
+            <img class="app-icon" src="./assets/projects/budget-tracker/icon.svg" alt="Budget Tracker app icon" width="88" height="88" />
+            <h3>Budget Tracker</h3>
+            <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
+            <div class="links">
+              <a class="pill" href="https://github.com/Sagnik-Das-03/BUDGET_APP" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+            <fieldset class="showcase">
+              <legend>Choose a screen</legend>
+              <input type="radio" name="screen" id="screen-dashboard" checked />
+              <input type="radio" name="screen" id="screen-transactions" />
+              <input type="radio" name="screen" id="screen-recurring" />
+              <div class="tabs">
+                <label for="screen-dashboard">Dashboard</label>
+                <label for="screen-transactions">Transactions</label>
+                <label for="screen-recurring">Recurring</label>
+              </div>
+              <div class="laptop">
+                <div class="screen">
+                  <img src="./assets/projects/budget-tracker/dashboard.png" alt="Dashboard screen: what is left this month and the month-end forecast (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/projects/budget-tracker/transactions.png" alt="Transactions screen: a searchable list with filters and totals (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/projects/budget-tracker/recurring.png" alt="Recurring screen: bills, savings and income that repeat (demo data)" width="1400" height="900" loading="lazy" />
+                </div>
+              </div>
+            </fieldset>
+            <ul>
+              <li><strong>Forecasts.</strong> Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions.</li>
+              <li><strong>Sync.</strong> Two-way Google Sheets sync that shows conflicts instead of silently overwriting them.</li>
+              <li><strong>Import.</strong> Reads CSV and PDF bank statements.</li>
+              <li><strong>Local AI.</strong> Optional AI features that run on small local models, with no cloud or API key.</li>
+            </ul>
+          </article>
+          <article class="tile sync reveal" id="sync-demo"></article>
+
+          <!-- Cards come from js/projects.js: add new projects there -->
+          <div class="grid" id="projects-main"></div>
+          <div class="grid grid-small" id="projects-more"></div>
+          <noscript><p>See all projects on <a href="https://github.com/Sagnik-Das-03">GitHub</a>.</p></noscript>
+        </div>
+      </section>
+
+      <section id="research" class="dark">
+        <div class="wrap reveal">
+          <h2>Research</h2>
+          <p class="statement">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</p>
+          <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal<br />Journal of The Institution of Engineers (India): Series B, 2025</p>
+          <div class="links">
+            <a class="more" href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">Read the paper</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="wrap">
+          <h2 class="reveal">Skills</h2>
+          <dl>
+            <div class="reveal">
+              <dt>Backend &amp; Data</dt>
+              <dd>Python, SQL, FastAPI, Flask, PostgreSQL, Redis, MongoDB, ClickHouse, Docker, AWS Bedrock</dd>
+            </div>
+            <div class="reveal">
+              <dt>Machine Learning</dt>
+              <dd>TensorFlow, OpenCV</dd>
+            </div>
+            <div class="reveal">
+              <dt>Android &amp; Web</dt>
+              <dd>Kotlin, Jetpack Compose, Java, React, TypeScript, JavaScript, HTML &amp; CSS</dd>
+            </div>
+            <div class="reveal">
+              <dt>Tools</dt>
+              <dd>Git, Postman</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap reveal">
+          <h2>Contact Me</h2>
+          <div class="links">
+            <a class="pill" href="mailto:sagnik07das@gmail.com">sagnik07das@gmail.com</a>
+            <a class="more" href="https://www.linkedin.com/in/sagnik-das03" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
       <p>Copyright &#169; 2026 Sagnik Das. All Rights Reserved.</p>
     </footer>
-    <script src="script.js"></script>
+    <script src="js/slideshow.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/project-cards.js"></script>
+    <script src="js/sync-demo.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>
