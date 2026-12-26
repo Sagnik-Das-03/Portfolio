@@ -8,7 +8,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600&display=swap" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/sync-demo.css" />
     <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
@@ -29,7 +32,7 @@
     </header>
     <main id="top">
       <section class="hero">
-        <img src="./assets/profile-pic.png" alt="Sagnik Das" width="317" height="317" />
+        <img src="./assets/profile/portrait.png" alt="Sagnik Das" width="317" height="317" />
         <h1>Sagnik Das</h1>
         <p class="lead">Software Engineer, Backend &amp; AI</p>
         <div class="links">
@@ -41,7 +44,7 @@
 
       <section id="about">
         <div class="wrap about">
-          <img class="reveal" src="./assets/profile-pic-2.png" alt="Sagnik Das on campus" width="720" height="720" loading="lazy" />
+          <img class="reveal" src="./assets/profile/campus.png" alt="Sagnik Das on campus" width="720" height="720" loading="lazy" />
           <div class="reveal">
             <h2>About Me</h2>
             <p class="statement">
@@ -60,7 +63,7 @@
         <div class="wrap">
           <h2 class="reveal">Projects</h2>
           <article class="tile featured reveal">
-            <img class="app-icon" src="./assets/budget-icon.svg" alt="Budget Tracker app icon" width="88" height="88" />
+            <img class="app-icon" src="./assets/projects/budget-tracker/icon.svg" alt="Budget Tracker app icon" width="88" height="88" />
             <h3>Budget Tracker</h3>
             <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
             <div class="links">
@@ -78,9 +81,9 @@
               </div>
               <div class="laptop">
                 <div class="screen">
-                  <img src="./assets/budget-dashboard.png" alt="Dashboard screen: what is left this month and the month-end forecast (demo data)" width="1400" height="900" loading="lazy" />
-                  <img src="./assets/budget-transactions.png" alt="Transactions screen: a searchable list with filters and totals (demo data)" width="1400" height="900" loading="lazy" />
-                  <img src="./assets/budget-recurring.png" alt="Recurring screen: bills, savings and income that repeat (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/projects/budget-tracker/dashboard.png" alt="Dashboard screen: what is left this month and the month-end forecast (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/projects/budget-tracker/transactions.png" alt="Transactions screen: a searchable list with filters and totals (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/projects/budget-tracker/recurring.png" alt="Recurring screen: bills, savings and income that repeat (demo data)" width="1400" height="900" loading="lazy" />
                 </div>
               </div>
             </fieldset>
@@ -91,90 +94,12 @@
               <li><strong>Local AI.</strong> Optional AI features that run on small local models, with no cloud or API key.</li>
             </ul>
           </article>
-          <div class="grid">
-          <article class="tile reveal">
-            <h3>Satellite Segmentation</h3>
-            <p>Land cover segmentation with U&#8209;Net and smooth patch blending, reaching 70% IoU</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/Unet-LandCover" target="_blank" rel="noopener" aria-label="Satellite Segmentation on GitHub">GitHub</a>
-            </div>
-            <img src="./assets/project-7.png" alt="" loading="lazy" width="1080" height="1080" />
-          </article>
-          <article class="tile reveal">
-            <h3>PalateCraft</h3>
-            <p>Android recipe app with Jetpack Compose, Retrofit and offline storage</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/RecipeApp" target="_blank" rel="noopener" aria-label="PalateCraft on GitHub">GitHub</a>
-              <a class="more" href="https://youtu.be/yFjcq3KP9xM?feature=shared" target="_blank" rel="noopener" aria-label="PalateCraft live demo">Live Demo</a>
-            </div>
-            <img src="./assets/project-2.png" alt="" loading="lazy" width="1080" height="1080" />
-          </article>
-          <article class="tile reveal">
-            <h3>Weather App</h3>
-            <p>Android weather app in Kotlin and Jetpack Compose</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/WeatherApp" target="_blank" rel="noopener" aria-label="Weather App on GitHub">GitHub</a>
-              <a class="more" href="https://youtu.be/DyCkm0jojz4" target="_blank" rel="noopener" aria-label="Weather App live demo">Live Demo</a>
-            </div>
-            <img src="./assets/project-4.png" alt="" loading="lazy" width="1080" height="1080" />
-          </article>
-          <article class="tile reveal">
-            <h3>MapME</h3>
-            <p>Android app for saving places as markers with the Google Maps API</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/MAP-ME" target="_blank" rel="noopener" aria-label="MapME on GitHub">GitHub</a>
-              <a class="more" href="https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB" target="_blank" rel="noopener" aria-label="MapME live demo">Live Demo</a>
-            </div>
-            <img src="./assets/project-6.png" alt="" loading="lazy" width="1080" height="1080" />
-          </article>
-          <article class="tile reveal">
-            <h3>PokeDex</h3>
-            <p>Pokémon guide for Android in Kotlin and Jetpack Compose</p>
-            <div class="links">
-              <a class="more" href="https://youtu.be/ybu5BGKpWrw" target="_blank" rel="noopener" aria-label="PokeDex live demo">Live Demo</a>
-            </div>
-            <img src="./assets/project-5.png" alt="" loading="lazy" width="1080" height="1080" />
-          </article>
-          <article class="tile reveal">
-            <h3>Num Converter</h3>
-            <p>Number conversion app for Android</p>
-            <div class="links">
-              <a class="more" href="https://youtu.be/fpLuS9lf7gI" target="_blank" rel="noopener" aria-label="Num Converter live demo">Live Demo</a>
-            </div>
-            <img src="./assets/project-3.png" alt="" loading="lazy" width="1080" height="1080" />
-          </article>
-          </div>
-          <div class="grid grid-small">
-          <article class="tile reveal">
-            <h3>GAN U&#8209;Net Experiments</h3>
-            <p>Combining GANs and attention U&#8209;Nets for lung segmentation, in TensorFlow</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/UnetGanModelsExperiments" target="_blank" rel="noopener" aria-label="GAN U&#8209;Net Experiments on GitHub">GitHub</a>
-            </div>
-          </article>
-          <article class="tile reveal">
-            <h3>Digit Recognition API</h3>
-            <p>Flask API that predicts a handwritten digit from an uploaded image</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI" target="_blank" rel="noopener" aria-label="Digit Recognition API on GitHub">GitHub</a>
-            </div>
-          </article>
-          <article class="tile reveal">
-            <h3>Event Platform Server</h3>
-            <p>Backend for an event ticketing system, built with Ktor, MongoDB and Koin</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/EventPlatformServer" target="_blank" rel="noopener" aria-label="Event Platform Server on GitHub">GitHub</a>
-            </div>
-          </article>
-          <article class="tile reveal">
-            <h3>ASDATA</h3>
-            <p>Education website built with HTML, CSS and JavaScript</p>
-            <div class="links">
-              <a class="more" href="https://github.com/Sagnik-Das-03/ASDATA" target="_blank" rel="noopener" aria-label="ASDATA on GitHub">GitHub</a>
-              <a class="more" href="https://sagnik-das-03.github.io/ASDATA/Home/homepage.html" target="_blank" rel="noopener" aria-label="ASDATA live demo">Live Demo</a>
-            </div>
-          </article>
-          </div>
+          <article class="tile sync reveal" id="sync-demo"></article>
+
+          <!-- Cards come from js/projects.js: add new projects there -->
+          <div class="grid" id="projects-main"></div>
+          <div class="grid grid-small" id="projects-more"></div>
+          <noscript><p>See all projects on <a href="https://github.com/Sagnik-Das-03">GitHub</a>.</p></noscript>
         </div>
       </section>
 
@@ -226,6 +151,9 @@
     <footer>
       <p>Copyright &#169; 2026 Sagnik Das. All Rights Reserved.</p>
     </footer>
-    <script src="script.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/project-cards.js"></script>
+    <script src="js/sync-demo.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

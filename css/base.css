@@ -1,0 +1,152 @@
+/* Colours, type, links and transitions shared by every section */
+:root {
+  --text: #1d1d1f;
+  --muted: #57575f;
+  --page: #f7f8fd;
+  --tile: rgba(255, 255, 255, 0.72);
+  --dots: radial-gradient(rgba(60, 70, 140, 0.2) 1px, transparent 1.4px) 0 0 / 22px 22px;
+  --line: #d2d2d7;
+  --blue: #0071e3;
+  --link: #0066cc;
+  --ease: cubic-bezier(0.28, 0.11, 0.32, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 3rem;
+}
+
+body {
+  background: var(--page);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(3rem, 9vw, 6rem);
+  letter-spacing: -0.045em;
+}
+
+h2 {
+  font-size: clamp(2.25rem, 5.5vw, 3.5rem);
+  letter-spacing: -0.035em;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+section {
+  padding: clamp(4.5rem, 11vw, 8.5rem) 0;
+}
+
+.wrap {
+  margin: 0 auto;
+  max-width: 1080px;
+  width: calc(100% - 2.75rem);
+}
+
+/* LINKS */
+
+.links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+.pill {
+  background: var(--blue);
+  border-radius: 999px;
+  color: white;
+  padding: 0.6rem 1.35rem;
+  transition: background 250ms var(--ease);
+}
+
+.pill:hover {
+  background: #0066cc;
+}
+
+.more::after {
+  content: "›";
+  display: inline-block;
+  margin-left: 0.3em;
+  transition: transform 250ms var(--ease);
+}
+
+.more:hover::after {
+  transform: translateX(3px);
+}
+
+/* TRANSITIONS */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 900ms var(--ease), transform 900ms var(--ease);
+}
+
+.js .reveal.shown {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Reduced motion: keep the fades, drop the movement */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .reveal,
+  .more:hover::after {
+    transform: none;
+  }
+}

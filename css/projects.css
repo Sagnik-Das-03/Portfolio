@@ -1,0 +1,223 @@
+/* PROJECTS */
+
+#projects {
+  background: linear-gradient(var(--page), #e3ecff 18%, #ebe3ff 60%, #fbe9e6);
+}
+
+#projects h2 {
+  margin-bottom: 2.5rem;
+}
+
+.tile {
+  background: var(--tile);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 1.75rem;
+  box-shadow: 0 10px 34px rgba(60, 60, 130, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.tile p {
+  color: var(--muted);
+  margin: 0.6rem 0 1rem;
+}
+
+.featured {
+  align-items: center;
+  padding: clamp(2.25rem, 6vw, 4.5rem) clamp(1.5rem, 5vw, 4rem);
+  text-align: center;
+}
+
+.featured h3 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.035em;
+}
+
+.featured p {
+  font-size: 1.2rem;
+  margin: 1rem 0 1.5rem;
+  max-width: 38rem;
+}
+
+.app-icon {
+  filter: drop-shadow(0 10px 18px rgba(10, 70, 55, 0.28));
+  margin-bottom: 1.5rem;
+  width: 5.5rem;
+}
+
+/* Laptop frame with screens to switch between */
+.showcase {
+  border: 0;
+  margin: 2.5rem 0 3rem;
+  min-width: 0;
+  position: relative;
+  width: 100%;
+}
+
+.showcase legend,
+.showcase input {
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+.tabs {
+  background: rgba(90, 95, 150, 0.12);
+  border-radius: 999px;
+  display: inline-flex;
+  margin-bottom: 2rem;
+  padding: 0.25rem;
+}
+
+.tabs label,
+.tabs button {
+  background: none;
+  border: 0;
+  font-family: inherit;
+  letter-spacing: inherit;
+  border-radius: 999px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0.45rem 1.1rem;
+  transition: background 350ms var(--ease), color 350ms var(--ease), box-shadow 350ms var(--ease);
+}
+
+#screen-dashboard:checked ~ .tabs [for="screen-dashboard"],
+#screen-transactions:checked ~ .tabs [for="screen-transactions"],
+#screen-recurring:checked ~ .tabs [for="screen-recurring"],
+.tabs button[aria-current="true"] {
+  background: white;
+  box-shadow: 0 2px 8px rgba(40, 40, 90, 0.16);
+  color: var(--text);
+}
+
+.showcase input:focus-visible ~ .tabs {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.laptop {
+  margin: 0 auto;
+  max-width: 850px;
+  width: 92%;
+}
+
+.screen {
+  background: #fafaf8;
+  border: clamp(6px, 1.4vw, 14px) solid #17171b;
+  border-radius: clamp(10px, 2vw, 22px) clamp(10px, 2vw, 22px) 0 0;
+  box-shadow: 0 0 0 1px #46464d, 0 24px 60px rgba(40, 40, 90, 0.22);
+  display: grid;
+  overflow: hidden;
+}
+
+.screen img {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transition: opacity 600ms var(--ease);
+}
+
+#screen-dashboard:checked ~ .laptop img:nth-child(1),
+#screen-transactions:checked ~ .laptop img:nth-child(2),
+#screen-recurring:checked ~ .laptop img:nth-child(3) {
+  opacity: 1;
+}
+
+.laptop::after {
+  background:
+    radial-gradient(60px 7px at 50% 0, #9a9ba3 98%, transparent),
+    linear-gradient(#e6e7ec, #b4b5bd);
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 16px 30px rgba(40, 40, 90, 0.2);
+  content: "";
+  display: block;
+  height: clamp(8px, 1.6vw, 16px);
+  margin: 0 -6%;
+}
+
+.featured ul {
+  color: var(--muted);
+  display: grid;
+  font-size: 0.95rem;
+  gap: 1.75rem;
+  grid-template-columns: repeat(4, 1fr);
+  list-style: none;
+  text-align: left;
+}
+
+.featured strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 1.25rem;
+}
+
+.grid-small {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-small .tile {
+  padding: 1.5rem;
+}
+
+.grid-small h3 {
+  font-size: 1.2rem;
+}
+
+.grid-small .links {
+  margin-top: auto;
+}
+
+.grid .tile img {
+  border-radius: 1rem;
+  margin-top: auto;
+  transition: transform 600ms var(--ease);
+}
+
+.grid .tile .links:not(:last-child) {
+  margin-bottom: 1.75rem;
+}
+
+.grid .tile:hover img {
+  transform: scale(1.025);
+}
+
+@media (max-width: 1000px) {
+  .grid,
+  .featured ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tabs label,
+  .tabs button {
+    font-size: min(0.85rem, 3.4vw);
+    padding: 0.45rem min(0.7rem, 2vw);
+  }
+
+  .laptop {
+    width: 89%;
+  }
+
+  .grid,
+  .featured ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grid .tile:hover img {
+    transform: none;
+  }
+}
