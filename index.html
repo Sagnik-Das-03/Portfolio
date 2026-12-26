@@ -60,12 +60,30 @@
         <div class="wrap">
           <h2 class="reveal">Projects</h2>
           <article class="tile featured reveal">
+            <img class="app-icon" src="./assets/budget-icon.svg" alt="Budget Tracker app icon" width="88" height="88" />
             <h3>Budget Tracker</h3>
             <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
             <div class="links">
               <a class="pill" href="https://github.com/Sagnik-Das-03/BUDGET_APP" target="_blank" rel="noopener">View on GitHub</a>
             </div>
-            <img src="./assets/budget-tracker.png" alt="Budget Tracker dashboard with made-up demo data" width="1400" height="900" loading="lazy" />
+            <fieldset class="showcase">
+              <legend>Choose a screen</legend>
+              <input type="radio" name="screen" id="screen-dashboard" checked />
+              <input type="radio" name="screen" id="screen-transactions" />
+              <input type="radio" name="screen" id="screen-recurring" />
+              <div class="tabs">
+                <label for="screen-dashboard">Dashboard</label>
+                <label for="screen-transactions">Transactions</label>
+                <label for="screen-recurring">Recurring</label>
+              </div>
+              <div class="laptop">
+                <div class="screen">
+                  <img src="./assets/budget-dashboard.png" alt="Dashboard screen: what is left this month and the month-end forecast (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/budget-transactions.png" alt="Transactions screen: a searchable list with filters and totals (demo data)" width="1400" height="900" loading="lazy" />
+                  <img src="./assets/budget-recurring.png" alt="Recurring screen: bills, savings and income that repeat (demo data)" width="1400" height="900" loading="lazy" />
+                </div>
+              </div>
+            </fieldset>
             <ul>
               <li><strong>Forecasts.</strong> Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions.</li>
               <li><strong>Sync.</strong> Two-way Google Sheets sync that shows conflicts instead of silently overwriting them.</li>
