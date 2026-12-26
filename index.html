@@ -7,15 +7,16 @@
     <meta name="description" content="Sagnik Das, software engineer building backend services and AI-powered applications." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Poppins:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600&display=swap" />
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <header>
       <nav aria-label="Main">
         <a class="logo" href="#top">Sagnik Das</a>
         <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
-          <span></span><span></span><span></span>
+          <span></span><span></span>
         </button>
         <ul id="menu">
           <li><a href="#about">About</a></li>
@@ -28,175 +29,178 @@
     </header>
     <main id="top">
       <section class="hero">
-        <div class="wrap">
-          <div>
-            <p class="hello">Hello, I'm</p>
-            <h1>Sagnik Das</h1>
-            <p class="role">Software Engineer, Backend &amp; AI</p>
-            <div class="btns">
-              <a class="btn btn-main" href="#projects">My Work</a>
-              <a class="btn" href="https://github.com/Sagnik-Das-03" target="_blank" rel="noopener">GitHub</a>
-              <a class="btn" href="https://www.linkedin.com/in/sagnik-das03" target="_blank" rel="noopener">LinkedIn</a>
-            </div>
-          </div>
-          <img class="panel portrait" src="./assets/profile-pic.png" alt="Sagnik Das" width="317" height="317" />
+        <img src="./assets/profile-pic.png" alt="Sagnik Das" width="317" height="317" />
+        <h1>Sagnik Das</h1>
+        <p class="lead">Software Engineer, Backend &amp; AI</p>
+        <div class="links">
+          <a class="pill" href="#projects">My Work</a>
+          <a class="more" href="https://github.com/Sagnik-Das-03" target="_blank" rel="noopener">GitHub</a>
+          <a class="more" href="https://www.linkedin.com/in/sagnik-das03" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </section>
 
       <section id="about">
         <div class="wrap about">
-          <img class="panel" src="./assets/profile-pic-2.png" alt="Sagnik Das on campus" width="720" height="720" loading="lazy" />
-          <div>
+          <img class="reveal" src="./assets/profile-pic-2.png" alt="Sagnik Das on campus" width="720" height="720" loading="lazy" />
+          <div class="reveal">
             <h2>About Me</h2>
-            <p>
-              I'm a software engineer who builds full-stack Python apps, image segmentation models and native Android apps. My main project right now is Budget Tracker, a personal finance app that runs on your own computer. I also co-wrote a published paper on segmenting lung CT scans.
+            <p class="statement">
+              I build full-stack Python apps, image segmentation models and native Android apps.
             </p>
-            <div class="panel edu">
-              <h3>Education</h3>
-              <p>B.Tech in Computer Science and Engineering<br />Dr. B. C. Roy Engineering College, 2021 – 2025<br />CGPA 8.60</p>
-            </div>
+            <p>
+              My main project right now is Budget Tracker, a personal finance app that runs on your own computer. I also co-wrote a published paper on segmenting lung CT scans.
+            </p>
+            <h3>Education</h3>
+            <p>B.Tech in Computer Science and Engineering<br />Dr. B. C. Roy Engineering College, 2021 – 2025<br />CGPA 8.60</p>
           </div>
         </div>
       </section>
 
-      <section id="projects" class="tint">
+      <section id="projects">
         <div class="wrap">
-          <h2>Projects</h2>
-          <article class="panel featured">
-            <img src="./assets/budget-tracker.png" alt="Budget Tracker dashboard with made-up demo data" width="1400" height="900" loading="lazy" />
-            <div>
-              <h3>Budget Tracker</h3>
-              <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
-              <ul>
-                <li>Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions</li>
-                <li>Two-way Google Sheets sync that shows conflicts instead of silently overwriting them</li>
-                <li>CSV and PDF bank statement import</li>
-                <li>Optional AI features that run on small local models, with no cloud or API key</li>
-              </ul>
-              <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/BUDGET_APP" target="_blank" rel="noopener" aria-label="Budget Tracker on GitHub">GitHub</a></div>
+          <h2 class="reveal">Projects</h2>
+          <article class="tile featured reveal">
+            <h3>Budget Tracker</h3>
+            <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
+            <div class="links">
+              <a class="pill" href="https://github.com/Sagnik-Das-03/BUDGET_APP" target="_blank" rel="noopener">View on GitHub</a>
             </div>
+            <img src="./assets/budget-tracker.png" alt="Budget Tracker dashboard with made-up demo data" width="1400" height="900" loading="lazy" />
+            <ul>
+              <li><strong>Forecasts.</strong> Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions.</li>
+              <li><strong>Sync.</strong> Two-way Google Sheets sync that shows conflicts instead of silently overwriting them.</li>
+              <li><strong>Import.</strong> Reads CSV and PDF bank statements.</li>
+              <li><strong>Local AI.</strong> Optional AI features that run on small local models, with no cloud or API key.</li>
+            </ul>
           </article>
           <div class="grid">
-          <article class="panel card">
-            <img src="./assets/project-7.png" alt="" loading="lazy" width="1080" height="1080" />
+          <article class="tile reveal">
             <h3>Satellite Segmentation</h3>
             <p>Land cover segmentation with U&#8209;Net and smooth patch blending, reaching 70% IoU</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/Unet-LandCover" target="_blank" rel="noopener" aria-label="Satellite Segmentation on GitHub">GitHub</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/Unet-LandCover" target="_blank" rel="noopener" aria-label="Satellite Segmentation on GitHub">GitHub</a>
+            </div>
+            <img src="./assets/project-7.png" alt="" loading="lazy" width="1080" height="1080" />
           </article>
-          <article class="panel card">
-            <img src="./assets/project-2.png" alt="" loading="lazy" width="1080" height="1080" />
+          <article class="tile reveal">
             <h3>PalateCraft</h3>
             <p>Android recipe app with Jetpack Compose, Retrofit and offline storage</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/RecipeApp" target="_blank" rel="noopener" aria-label="PalateCraft on GitHub">GitHub</a><a class="btn btn-main" href="https://youtu.be/yFjcq3KP9xM?feature=shared" target="_blank" rel="noopener" aria-label="PalateCraft live demo">Live Demo</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/RecipeApp" target="_blank" rel="noopener" aria-label="PalateCraft on GitHub">GitHub</a>
+              <a class="more" href="https://youtu.be/yFjcq3KP9xM?feature=shared" target="_blank" rel="noopener" aria-label="PalateCraft live demo">Live Demo</a>
+            </div>
+            <img src="./assets/project-2.png" alt="" loading="lazy" width="1080" height="1080" />
           </article>
-          <article class="panel card">
-            <img src="./assets/project-4.png" alt="" loading="lazy" width="1080" height="1080" />
+          <article class="tile reveal">
             <h3>Weather App</h3>
             <p>Android weather app in Kotlin and Jetpack Compose</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/WeatherApp" target="_blank" rel="noopener" aria-label="Weather App on GitHub">GitHub</a><a class="btn btn-main" href="https://youtu.be/DyCkm0jojz4" target="_blank" rel="noopener" aria-label="Weather App live demo">Live Demo</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/WeatherApp" target="_blank" rel="noopener" aria-label="Weather App on GitHub">GitHub</a>
+              <a class="more" href="https://youtu.be/DyCkm0jojz4" target="_blank" rel="noopener" aria-label="Weather App live demo">Live Demo</a>
+            </div>
+            <img src="./assets/project-4.png" alt="" loading="lazy" width="1080" height="1080" />
           </article>
-          <article class="panel card">
-            <img src="./assets/project-6.png" alt="" loading="lazy" width="1080" height="1080" />
+          <article class="tile reveal">
             <h3>MapME</h3>
             <p>Android app for saving places as markers with the Google Maps API</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/MAP-ME" target="_blank" rel="noopener" aria-label="MapME on GitHub">GitHub</a><a class="btn btn-main" href="https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB" target="_blank" rel="noopener" aria-label="MapME live demo">Live Demo</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/MAP-ME" target="_blank" rel="noopener" aria-label="MapME on GitHub">GitHub</a>
+              <a class="more" href="https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB" target="_blank" rel="noopener" aria-label="MapME live demo">Live Demo</a>
+            </div>
+            <img src="./assets/project-6.png" alt="" loading="lazy" width="1080" height="1080" />
           </article>
-          <article class="panel card">
-            <img src="./assets/project-5.png" alt="" loading="lazy" width="1080" height="1080" />
+          <article class="tile reveal">
             <h3>PokeDex</h3>
             <p>Pokémon guide for Android in Kotlin and Jetpack Compose</p>
-            <div class="btns"><a class="btn btn-main" href="https://youtu.be/ybu5BGKpWrw" target="_blank" rel="noopener" aria-label="PokeDex live demo">Live Demo</a></div>
+            <div class="links">
+              <a class="more" href="https://youtu.be/ybu5BGKpWrw" target="_blank" rel="noopener" aria-label="PokeDex live demo">Live Demo</a>
+            </div>
+            <img src="./assets/project-5.png" alt="" loading="lazy" width="1080" height="1080" />
           </article>
-          <article class="panel card">
-            <img src="./assets/project-3.png" alt="" loading="lazy" width="1080" height="1080" />
+          <article class="tile reveal">
             <h3>Num Converter</h3>
             <p>Number conversion app for Android</p>
-            <div class="btns"><a class="btn btn-main" href="https://youtu.be/fpLuS9lf7gI" target="_blank" rel="noopener" aria-label="Num Converter live demo">Live Demo</a></div>
+            <div class="links">
+              <a class="more" href="https://youtu.be/fpLuS9lf7gI" target="_blank" rel="noopener" aria-label="Num Converter live demo">Live Demo</a>
+            </div>
+            <img src="./assets/project-3.png" alt="" loading="lazy" width="1080" height="1080" />
           </article>
           </div>
           <div class="grid grid-small">
-          <article class="panel card">
+          <article class="tile reveal">
             <h3>GAN U&#8209;Net Experiments</h3>
             <p>Combining GANs and attention U&#8209;Nets for lung segmentation, in TensorFlow</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/UnetGanModelsExperiments" target="_blank" rel="noopener" aria-label="GAN U&#8209;Net Experiments on GitHub">GitHub</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/UnetGanModelsExperiments" target="_blank" rel="noopener" aria-label="GAN U&#8209;Net Experiments on GitHub">GitHub</a>
+            </div>
           </article>
-          <article class="panel card">
+          <article class="tile reveal">
             <h3>Digit Recognition API</h3>
             <p>Flask API that predicts a handwritten digit from an uploaded image</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI" target="_blank" rel="noopener" aria-label="Digit Recognition API on GitHub">GitHub</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI" target="_blank" rel="noopener" aria-label="Digit Recognition API on GitHub">GitHub</a>
+            </div>
           </article>
-          <article class="panel card">
+          <article class="tile reveal">
             <h3>Event Platform Server</h3>
             <p>Backend for an event ticketing system, built with Ktor, MongoDB and Koin</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/EventPlatformServer" target="_blank" rel="noopener" aria-label="Event Platform Server on GitHub">GitHub</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/EventPlatformServer" target="_blank" rel="noopener" aria-label="Event Platform Server on GitHub">GitHub</a>
+            </div>
           </article>
-          <article class="panel card">
+          <article class="tile reveal">
             <h3>ASDATA</h3>
             <p>Education website built with HTML, CSS and JavaScript</p>
-            <div class="btns"><a class="btn" href="https://github.com/Sagnik-Das-03/ASDATA" target="_blank" rel="noopener" aria-label="ASDATA on GitHub">GitHub</a><a class="btn btn-main" href="https://sagnik-das-03.github.io/ASDATA/Home/homepage.html" target="_blank" rel="noopener" aria-label="ASDATA live demo">Live Demo</a></div>
+            <div class="links">
+              <a class="more" href="https://github.com/Sagnik-Das-03/ASDATA" target="_blank" rel="noopener" aria-label="ASDATA on GitHub">GitHub</a>
+              <a class="more" href="https://sagnik-das-03.github.io/ASDATA/Home/homepage.html" target="_blank" rel="noopener" aria-label="ASDATA live demo">Live Demo</a>
+            </div>
           </article>
           </div>
         </div>
       </section>
 
-      <section id="research">
-        <div class="wrap">
+      <section id="research" class="dark">
+        <div class="wrap reveal">
           <h2>Research</h2>
-          <article class="panel paper">
-            <h3><a href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</a></h3>
-            <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal</p>
-            <p>Journal of The Institution of Engineers (India): Series B, 2025</p>
-          </article>
+          <p class="statement">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</p>
+          <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal<br />Journal of The Institution of Engineers (India): Series B, 2025</p>
+          <div class="links">
+            <a class="more" href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">Read the paper</a>
+          </div>
         </div>
       </section>
 
       <section id="skills">
         <div class="wrap">
-          <h2>Skills</h2>
-          <div class="skills">
-            <h3>Backend &amp; Data</h3>
-            <ul class="tags">
-              <li>Python</li>
-              <li>SQL</li>
-              <li>FastAPI</li>
-              <li>Flask</li>
-              <li>PostgreSQL</li>
-              <li>Redis</li>
-              <li>MongoDB</li>
-              <li>ClickHouse</li>
-              <li>Docker</li>
-              <li>AWS Bedrock</li>
-            </ul>
-            <h3>Machine Learning</h3>
-            <ul class="tags">
-              <li>TensorFlow</li>
-              <li>OpenCV</li>
-            </ul>
-            <h3>Android &amp; Web</h3>
-            <ul class="tags">
-              <li>Kotlin</li>
-              <li>Jetpack Compose</li>
-              <li>Java</li>
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>JavaScript</li>
-              <li>HTML &amp; CSS</li>
-            </ul>
-            <h3>Tools</h3>
-            <ul class="tags">
-              <li>Git</li>
-              <li>Postman</li>
-            </ul>
-          </div>
+          <h2 class="reveal">Skills</h2>
+          <dl>
+            <div class="reveal">
+              <dt>Backend &amp; Data</dt>
+              <dd>Python, SQL, FastAPI, Flask, PostgreSQL, Redis, MongoDB, ClickHouse, Docker, AWS Bedrock</dd>
+            </div>
+            <div class="reveal">
+              <dt>Machine Learning</dt>
+              <dd>TensorFlow, OpenCV</dd>
+            </div>
+            <div class="reveal">
+              <dt>Android &amp; Web</dt>
+              <dd>Kotlin, Jetpack Compose, Java, React, TypeScript, JavaScript, HTML &amp; CSS</dd>
+            </div>
+            <div class="reveal">
+              <dt>Tools</dt>
+              <dd>Git, Postman</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
-      <section id="contact" class="contact">
-        <div class="wrap">
+      <section id="contact">
+        <div class="wrap reveal">
           <h2>Contact Me</h2>
-          <div class="btns">
-            <a class="btn btn-main" href="mailto:sagnik07das@gmail.com">sagnik07das@gmail.com</a>
-            <a class="btn" href="https://www.linkedin.com/in/sagnik-das03" target="_blank" rel="noopener">LinkedIn</a>
+          <div class="links">
+            <a class="pill" href="mailto:sagnik07das@gmail.com">sagnik07das@gmail.com</a>
+            <a class="more" href="https://www.linkedin.com/in/sagnik-das03" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
       </section>
