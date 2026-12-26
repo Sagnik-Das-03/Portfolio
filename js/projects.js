@@ -17,6 +17,7 @@
  * pictures how many of them there are, if they are square pictures
  * github   link to the repo (optional)
  * demo     link to a video or live site (optional)
+ * paper    link to a published paper (optional)
  */
 const PROJECT_GROUPS = [
   {
@@ -31,10 +32,11 @@ const PROJECT_GROUPS = [
       },
       {
         title: "GAN U‑Net Experiments",
-        summary: "Combining GANs and attention U‑Nets for lung segmentation, in TensorFlow",
+        summary: "Lung CT segmentation with GANs and U‑Nets, 84.39% accurate in our paper",
         folder: "gan-unet",
         pictures: 6,
         github: "https://github.com/Sagnik-Das-03/UnetGanModelsExperiments",
+        paper: "https://doi.org/10.1007/s40031-025-01203-6",
       },
       {
         title: "Digit Recognition API",

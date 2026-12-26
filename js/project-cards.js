@@ -33,7 +33,7 @@ function projectSlides({ title, folder, screens, pictures }, index) {
 }
 
 function projectCard(project, index) {
-  const { title, summary, image, folder, screens, pictures, github, demo } = project;
+  const { title, summary, image, folder, screens, pictures, github, demo, paper } = project;
   const card = document.createElement("article");
   card.className = "tile reveal";
 
@@ -45,6 +45,7 @@ function projectCard(project, index) {
   links.className = "links";
   if (github) links.append(projectLink("GitHub", github, title));
   if (demo) links.append(projectLink("Live Demo", demo, title));
+  if (paper) links.append(projectLink("Paper", paper, title));
   if (screens) {
     const icon = document.createElement("img");
     icon.className = "card-icon";
