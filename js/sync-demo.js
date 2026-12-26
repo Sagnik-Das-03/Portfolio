@@ -1,6 +1,6 @@
 // Slideshow of how Budget Tracker syncs with Google Sheets. All rows are made up.
 {
-  const SECONDS_PER_SLIDE = 5;
+  const SECONDS_PER_SLIDE = 3;
   const coffee = { id: "TXN-2026-000126", name: "Coffee", category: "Food-Order", amount: "₹456.65" };
   const blinkit = { id: "TXN-2026-000125", name: "Blinkit", category: "Quick-Commerce", amount: "₹664.19" };
   const cab = { id: "TXN-2026-000124", name: "Cab ride", category: "Transport", amount: "₹245.49" };

@@ -57,7 +57,7 @@ const PROJECTS = [
   },
   {
     title: "Num Converter",
-    summary: "Number conversion app for Android",
+    summary: "Converts numbers between decimal, binary, octal and hexadecimal as you type",
     folder: "num-converter",
     screens: 4,
     github: "https://github.com/Sagnik-Das-03/NumConverter",

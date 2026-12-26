@@ -24,7 +24,7 @@
   grid-area: 1 / 1;
   min-width: 0;
   opacity: 0;
-  transition: opacity 700ms var(--ease), visibility 700ms;
+  transition: opacity 350ms var(--ease), visibility 350ms;
   visibility: hidden;
 }
 
@@ -142,7 +142,7 @@
 }
 
 .active .changed {
-  animation: highlight 1.6s var(--ease) both;
+  animation: highlight 900ms var(--ease) both;
 }
 
 @keyframes highlight {

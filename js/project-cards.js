@@ -22,13 +22,13 @@ function projectSlides({ title, folder, screens, pictures }, index) {
     slide.loading = "lazy";
     slide.alt = "";
     slide.width = screens ? 540 : 840;
-    slide.height = screens ? 1088 : 840;
+    slide.height = screens ? 1166 : 840;
     slide.src = `./assets/projects/${folder}/${i + 1}.webp`;
     return slide;
   });
   frame.append(...slides);
   // Neighbouring cards change at slightly different moments
-  slideshow(frame, slides, { seconds: 3.5, delay: (index % 3) * 0.8, threshold: 0.3 });
+  slideshow(frame, slides, { seconds: 2.5, delay: (index % 3) * 0.5, threshold: 0.3 });
   return frame;
 }
 
