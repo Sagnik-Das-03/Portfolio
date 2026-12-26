@@ -147,6 +147,7 @@
   font-size: clamp(1.6rem, 3.5vw, 2.25rem);
   letter-spacing: -0.03em;
   margin: 4.5rem 0 1.75rem;
+  scroll-margin-top: 5rem;
   text-align: center;
 }
 
@@ -155,6 +156,35 @@
   gap: 1.25rem;
   grid-template-columns: repeat(3, 1fr);
   margin-top: 1.25rem;
+}
+
+/* Before "Show more": one full row of three, or four cards on narrower screens */
+.collapsed .tile:nth-child(n + 5) {
+  display: none;
+}
+
+@media (min-width: 1001px) {
+  .collapsed .tile:nth-child(n + 4) {
+    display: none;
+  }
+}
+
+.show-more {
+  background: var(--tile);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--link);
+  cursor: pointer;
+  display: block;
+  font: inherit;
+  letter-spacing: inherit;
+  margin: 2.25rem auto 0;
+  padding: 0.7rem 1.6rem;
+  transition: border-color 250ms var(--ease);
+}
+
+.show-more:hover {
+  border-color: var(--link);
 }
 
 /* A card alone in the last row sits in the middle */

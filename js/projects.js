@@ -5,6 +5,9 @@
  *   1. Save a square picture as assets/projects/<name>.png (optional)
  *   2. Copy an entry in its group below and fill it in
  *
+ * A group with a showMore label starts with its first row or two of cards, and
+ * a button with that label shows the rest. So put the strongest projects first.
+ *
  * title    name on the card
  * summary  one sentence
  * image    file name in assets/projects/. Leave it out for a small card
@@ -44,6 +47,7 @@ const PROJECT_GROUPS = [
   },
   {
     name: "Android Apps",
+    showMore: "Show more apps",
     projects: [
       {
         title: "PalateCraft",
