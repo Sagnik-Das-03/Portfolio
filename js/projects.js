@@ -25,14 +25,14 @@ const PROJECT_GROUPS = [
     projects: [
       {
         title: "Satellite Segmentation",
-        summary: "Land cover segmentation with U‑Net and smooth patch blending, reaching 70% IoU",
+        summary: "Land cover segmentation with U‑Net and smooth patch blending, in TensorFlow",
         folder: "satellite-segmentation",
         pictures: 6,
         github: "https://github.com/Sagnik-Das-03/Unet-LandCover",
       },
       {
         title: "GAN U‑Net Experiments",
-        summary: "Lung CT segmentation with GANs and U‑Nets, 84.39% accurate in our paper",
+        summary: "Lung CT segmentation with GANs and U‑Nets, published in a Springer journal",
         folder: "gan-unet",
         pictures: 6,
         github: "https://github.com/Sagnik-Das-03/UnetGanModelsExperiments",
