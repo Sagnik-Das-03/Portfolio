@@ -4,7 +4,8 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Developer Portfolio</title>
+    <title>Sagnik Das | Software Engineer</title>
+    <meta name="description" content="Sagnik Das, software engineer building backend services and AI-powered applications." />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
@@ -15,6 +16,7 @@
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -31,6 +33,7 @@
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
         </div>
@@ -38,18 +41,18 @@
     </nav>
     <section id="profile">
       <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
+        <img src="./assets/profile-pic.png" alt="Sagnik Das" />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Sagnik Das</h1>
-        <p class="section__text__p2">Native Android Enthusiast</p>
+        <p class="section__text__p2">Software Engineer, Backend &amp; AI</p>
         <div class="btn-container">
           <button
             class="btn btn-color-2"
-            onclick="window.open('https://docs.google.com/document/d/1wQloZ041rJ1rMlxvbl4bnSR7wgmH9O14tTg1rQw6kG0/edit?usp=sharing')"
+            onclick="location.href='./#experience'"
           >
-            View CV
+            My Work
           </button>
           <button class="btn btn-color-1" onclick="location.href='./#contact'">
             Contact Info
@@ -91,7 +94,7 @@
                 class="icon"
               />
               <h3>Experience</h3>
-              <p>Android Development <br> Web Development (Frontend) <br> Image Segmentation</p>
+              <p>Software Engineer<br />Blueflag Security</p>
             </div>
             <div class="details-container">
               <img
@@ -100,12 +103,12 @@
                 class="icon"
               />
               <h3>Education</h3>
-              <p>B.Tech in<br />Computer Science and Engineering</p>
+              <p>B.Tech in Computer Science and Engineering<br />Dr. B. C. Roy Engineering College, 2021 – 2025<br />CGPA 8.60</p>
             </div>
           </div>
           <div class="text-container">
             <p>
-              Being a Native Android Developer and a frontend passionate, I am good at building smooth and engaging mobile interfaces. Passionate in Deep Learning, especially Image Segmentation, I intend to explore the inner workings of the technology to test limits and create new ways of thinking.n
+              I'm a software engineer at Blueflag Security, working mainly in Python on retrieval-augmented generation (RAG) and natural-language database querying. Before that I built fraud detection systems for banking. I also have a background in image segmentation research, including a published paper on lung CT scans, and in native Android development.
             </p>
           </div>
         </div>
@@ -122,173 +125,151 @@
       <h1 class="title">Experience</h1>
       <div class="experience-details-container">
         <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Programming Languages</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Beginner</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Java</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Kotlin</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
+          <div class="details-container job">
+            <h2 class="experience-sub-title">Software Engineer</h2>
+            <h3>Blueflag Security (PhotonX Technologies)</h3>
+            <p class="job-dates">Mar 2026 – Present</p>
+            <ul>
+              <li>Led backend development of PolicyGPT, a RAG chatbot that answers questions about internal company policies</li>
+              <li>Built an AI-powered query builder that turns natural language into database queries, so users can retrieve data directly in the app</li>
+            </ul>
           </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Android Development</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Frontend Development</h3>
-                  <p>Beginner</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Deep Learning</h3>
-                  <p>Beginner</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
+          <div class="details-container job">
+            <h2 class="experience-sub-title">Software Engineering Consultant</h2>
+            <h3>Idenza Inc.</h3>
+            <p class="job-dates">Jul 2025 – Mar 2026</p>
+            <ul>
+              <li>Designed and developed banking fraud management APIs, improving the fingerprinting infrastructure behind fraud detection</li>
+              <li>Built customer case management and risk-scoring systems, including schema design and SQL query optimization</li>
+              <li>Developed and deployed backend services with Python, PostgreSQL, Flask and Redis</li>
+            </ul>
           </div>
+        </div>
+        <div class="details-container publication">
+          <h2 class="experience-sub-title">Publication</h2>
+          <h3><a href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</a></h3>
+          <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal</p>
+          <p>Journal of The Institution of Engineers (India): Series B, 2025</p>
         </div>
       </div>
       <img
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon arrow"
-        onclick="location.href='./#projects'"
+        onclick="location.href='./#skills'"
       />
     </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
+    <section id="skills">
+      <p class="section__text__p1">What I Work With</p>
+      <h1 class="title">Skills</h1>
       <div class="experience-details-container">
         <div class="about-containers">
-          <div class="details-container color-container">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Backend &amp; Data</h2>
             <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Python</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>SQL</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Flask</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>PostgreSQL</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Redis</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>MongoDB</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>ClickHouse</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Docker</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>AWS Bedrock</h3>
+              </article>
             </div>
-            <h2 class="experience-sub-title project-title">ASDATA</h2>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">ML, Android &amp; Tools</h2>
+            <div class="article-container">
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>TensorFlow</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>OpenCV</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Kotlin</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Jetpack Compose</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Java</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>JavaScript</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>HTML &amp; CSS</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Git</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Postman</h3>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My</p>
+      <h1 class="title">Projects</h1>
+      <div class="projects-grid">
+          <div class="details-container color-container">
+            <img src="./assets/project-7.png" alt="Satellite Segmentation" class="project-img" />
+            <h2 class="experience-sub-title project-title">Satellite Segmentation</h2>
+            <p class="project-desc">Land cover segmentation with U&#8209;Net and smooth patch blending, reaching 70% IoU</p>
             <div class="btn-container">
               <button
                 class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/ASDATA', '_blank')"
+                onclick="window.open('https://github.com/Sagnik-Das-03/Unet-LandCover', '_blank')"
               >
                 Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://sagnik-das-03.github.io/ASDATA/Home/homepage.html', '_blank')"
-              >
-                Live Demo
               </button>
             </div>
           </div>
           <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
+            <img src="./assets/project-2.png" alt="PalateCraft" class="project-img" />
             <h2 class="experience-sub-title project-title">PalateCraft</h2>
+            <p class="project-desc">Android recipe app with Jetpack Compose, Retrofit and offline storage</p>
             <div class="btn-container">
               <button
                 class="btn btn-color-2 project-btn"
@@ -305,46 +286,9 @@
             </div>
           </div>
           <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Num Converter</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/NumConverter', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/fpLuS9lf7gI', '_blank')"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="projects2">
-      <p class="section__text__p1"></p>
-      <h1 class="title"></h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-4.png"
-                alt="Project 4"
-                class="project-img"
-              />
-            </div>
+            <img src="./assets/project-4.png" alt="Weather App" class="project-img" />
             <h2 class="experience-sub-title project-title">Weather App</h2>
+            <p class="project-desc">Android weather app in Kotlin and Jetpack Compose</p>
             <div class="btn-container">
               <button
                 class="btn btn-color-2 project-btn"
@@ -361,49 +305,75 @@
             </div>
           </div>
           <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-5.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
+            <img src="./assets/project-5.png" alt="PokeDex" class="project-img" />
             <h2 class="experience-sub-title project-title">PokeDex</h2>
+            <p class="project-desc">Pokémon guide for Android in Kotlin and Jetpack Compose</p>
             <div class="btn-container">
               <button
                 class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/PokeDex', '_blank')">
+                onclick="window.open('https://github.com/Sagnik-Das-03/PokedexCompose', '_blank')"
+              >
                 Github
               </button>
-              <button class="btn btn-color-2 project-btn" 
-              onclick="window.open('https://youtu.be/ybu5BGKpWrw', '_blank');">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://youtu.be/ybu5BGKpWrw', '_blank')"
+              >
                 Live Demo
               </button>
             </div>
           </div>
           <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-6.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
+            <img src="./assets/project-6.png" alt="MapME" class="project-img" />
             <h2 class="experience-sub-title project-title">MapME</h2>
+            <p class="project-desc">Android app for saving places as markers with the Google Maps API</p>
             <div class="btn-container">
               <button
                 class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Sagnik-Das-03/MAP-ME', '_blank')">
+                onclick="window.open('https://github.com/Sagnik-Das-03/MAP-ME', '_blank')"
+              >
                 Github
               </button>
               <button
                 class="btn btn-color-2 project-btn"
-                onclick="window.open('https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB', '_blank')">
+                onclick="window.open('https://youtu.be/NjA_heloCZ4?si=WNC5CBfzUopth9kB', '_blank')"
+              >
                 Live Demo
               </button>
             </div>
           </div>
-        </div>
+          <div class="details-container color-container">
+            <img src="./assets/project-3.png" alt="Num Converter" class="project-img" />
+            <h2 class="experience-sub-title project-title">Num Converter</h2>
+            <p class="project-desc">Number conversion app for Android</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://youtu.be/fpLuS9lf7gI', '_blank')"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <img src="./assets/project-1.png" alt="ASDATA" class="project-img" />
+            <h2 class="experience-sub-title project-title">ASDATA</h2>
+            <p class="project-desc">Education website built with HTML, CSS and JavaScript</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://github.com/Sagnik-Das-03/ASDATA', '_blank')"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://sagnik-das-03.github.io/ASDATA/Home/homepage.html', '_blank')"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
       </div>
     </section>
     <section id="contact">
@@ -434,12 +404,13 @@
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
       </nav>
-      <p>Copyright &#169; 2023 Sagnik Das. All Rights Reserved.</p>
+      <p>Copyright &#169; 2026 Sagnik Das. All Rights Reserved.</p>
     </footer>
     <script src="script.js"></script>
   </body>

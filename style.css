@@ -119,7 +119,7 @@ a:hover {
 }
 
 .menu-links.open {
-  max-height: 300px;
+  max-height: 400px;
 }
 
 .hamburger-icon.open span:first-child {
@@ -359,9 +359,53 @@ article .icon {
   cursor: default;
 }
 
+.job ul {
+  margin-top: 1rem;
+  padding-left: 1.25rem;
+  text-align: left;
+  color: rgb(85, 85, 85);
+}
+
+.job li {
+  margin-bottom: 0.5rem;
+}
+
+.job .experience-sub-title,
+.publication .experience-sub-title {
+  margin-bottom: 0.5rem;
+}
+
+.publication h3 {
+  margin-bottom: 0.5rem;
+}
+
+.publication a {
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+/* SKILLS SECTION */
+
+#skills {
+  height: fit-content;
+}
+
+#skills .article-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 1.5rem 1rem;
+}
+
+#skills article {
+  width: auto;
+  justify-content: flex-start;
+  align-items: center;
+}
+
 /* PROJECTS SECTION */
 
 #projects {
+  height: fit-content;
   margin-top: 4.5rem;
   position: relative;
 }
@@ -371,10 +415,34 @@ article .icon {
   background: rgb(250, 250, 250);
 }
 
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.projects-grid .details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 1 18rem;
+}
+
+.projects-grid .btn-container {
+  margin-top: auto;
+}
+
 .project-img {
   border-radius: 2rem;
-  width: 90%;
-  height: 90%;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.project-desc {
+  margin-bottom: 1.5rem;
 }
 
 .project-title {
@@ -383,6 +451,8 @@ article .icon {
 }
 
 .project-btn {
+  width: auto;
+  padding: 0.75rem 1.25rem;
   color: black;
   border-color: rgb(163, 163, 163);
 }
