@@ -15,9 +15,9 @@
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -32,9 +32,9 @@
         </div>
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#research" onclick="toggleMenu()">Research</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
         </div>
       </div>
@@ -50,7 +50,7 @@
         <div class="btn-container">
           <button
             class="btn btn-color-2"
-            onclick="location.href='./#experience'"
+            onclick="location.href='./#projects'"
           >
             My Work
           </button>
@@ -94,7 +94,7 @@
                 class="icon"
               />
               <h3>Experience</h3>
-              <p>Software Engineer<br />Blueflag Security</p>
+              <p>Software Engineer<br />Backend &amp; AI</p>
             </div>
             <div class="details-container">
               <img
@@ -108,7 +108,7 @@
           </div>
           <div class="text-container">
             <p>
-              I'm a software engineer at Blueflag Security, working mainly in Python on retrieval-augmented generation (RAG) and natural-language database querying. Before that I built fraud detection systems for banking. I also have a background in image segmentation research, including a published paper on lung CT scans, and in native Android development.
+              I'm a software engineer who builds full-stack Python apps, image segmentation models and native Android apps. My main project right now is Budget Tracker, a personal finance app that runs on your own computer. I also co-wrote a published paper on segmenting lung CT scans.
             </p>
           </div>
         </div>
@@ -117,141 +117,33 @@
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon arrow"
-        onclick="location.href='./#experience'"
+        onclick="location.href='./#projects'"
       />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container job">
-            <h2 class="experience-sub-title">Software Engineer</h2>
-            <h3>Blueflag Security (PhotonX Technologies)</h3>
-            <p class="job-dates">Mar 2026 – Present</p>
-            <ul>
-              <li>Led backend development of PolicyGPT, a RAG chatbot that answers questions about internal company policies</li>
-              <li>Built an AI-powered query builder that turns natural language into database queries, so users can retrieve data directly in the app</li>
-            </ul>
-          </div>
-          <div class="details-container job">
-            <h2 class="experience-sub-title">Software Engineering Consultant</h2>
-            <h3>Idenza Inc.</h3>
-            <p class="job-dates">Jul 2025 – Mar 2026</p>
-            <ul>
-              <li>Designed and developed banking fraud management APIs, improving the fingerprinting infrastructure behind fraud detection</li>
-              <li>Built customer case management and risk-scoring systems, including schema design and SQL query optimization</li>
-              <li>Developed and deployed backend services with Python, PostgreSQL, Flask and Redis</li>
-            </ul>
-          </div>
-        </div>
-        <div class="details-container publication">
-          <h2 class="experience-sub-title">Publication</h2>
-          <h3><a href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</a></h3>
-          <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal</p>
-          <p>Journal of The Institution of Engineers (India): Series B, 2025</p>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#skills'"
-      />
-    </section>
-    <section id="skills">
-      <p class="section__text__p1">What I Work With</p>
-      <h1 class="title">Skills</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend &amp; Data</h2>
-            <div class="article-container">
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Python</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>SQL</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Flask</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>PostgreSQL</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Redis</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>MongoDB</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>ClickHouse</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Docker</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>AWS Bedrock</h3>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">ML, Android &amp; Tools</h2>
-            <div class="article-container">
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>TensorFlow</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>OpenCV</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Kotlin</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Jetpack Compose</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Java</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>JavaScript</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>HTML &amp; CSS</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Git</h3>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="" class="icon" />
-                <h3>Postman</h3>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
     <section id="projects">
       <p class="section__text__p1">Browse My</p>
       <h1 class="title">Projects</h1>
+      <div class="details-container color-container featured">
+        <img src="./assets/budget-tracker.png" alt="Budget Tracker dashboard with made-up demo data" class="featured-img" />
+        <div>
+          <h2 class="experience-sub-title project-title">Budget Tracker</h2>
+          <p>Personal finance app that runs on your own computer, built with FastAPI, React, TypeScript and SQLite, with a Kotlin Android app.</p>
+          <ul>
+            <li>Month-end forecasts, unusual spending alerts, and automatic detection of bills and subscriptions</li>
+            <li>Two-way Google Sheets sync that shows conflicts instead of silently overwriting them</li>
+            <li>CSV and PDF bank statement import</li>
+            <li>Optional AI features that run on small local models, with no cloud or API key</li>
+          </ul>
+          <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://github.com/Sagnik-Das-03/BUDGET_APP', '_blank')"
+              >
+                Github
+              </button>
+            </div>
+        </div>
+      </div>
       <div class="projects-grid">
           <div class="details-container color-container">
             <img src="./assets/project-7.png" alt="Satellite Segmentation" class="project-img" />
@@ -369,6 +261,155 @@
             </div>
           </div>
       </div>
+      <div class="projects-grid">
+          <div class="details-container color-container">
+            <h2 class="experience-sub-title project-title">GAN U-Net Experiments</h2>
+            <p class="project-desc">Combining GANs and attention U-Nets for lung segmentation, in TensorFlow</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://github.com/Sagnik-Das-03/UnetGanModelsExperiments', '_blank')"
+              >
+                Github
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <h2 class="experience-sub-title project-title">Digit Recognition API</h2>
+            <p class="project-desc">Flask API that predicts a handwritten digit from an uploaded image</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI', '_blank')"
+              >
+                Github
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <h2 class="experience-sub-title project-title">Event Platform Server</h2>
+            <p class="project-desc">Backend for an event ticketing system, built with Ktor, MongoDB and Koin</p>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="window.open('https://github.com/Sagnik-Das-03/EventPlatformServer', '_blank')"
+              >
+                Github
+              </button>
+            </div>
+          </div>
+      </div>
+    </section>
+    <section id="research">
+      <p class="section__text__p1">Published</p>
+      <h1 class="title">Research</h1>
+      <div class="details-container publication">
+        <h3><a href="https://doi.org/10.1007/s40031-025-01203-6" target="_blank" rel="noopener">CT-GANet: A Fusion of GAN and UNet for CT Image Segmentation of Interstitial Lung Disease Affected Lung</a></h3>
+          <p>Sagnik Das, Biswadev Goswami, Tapas Pal, Rajesh P. Barnwal</p>
+          <p>Journal of The Institution of Engineers (India): Series B, 2025</p>
+      </div>
+    </section>
+    <section id="skills">
+      <p class="section__text__p1">What I Work With</p>
+      <h1 class="title">Skills</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Backend &amp; Data</h2>
+            <div class="article-container">
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Python</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>SQL</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>FastAPI</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Flask</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>PostgreSQL</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Redis</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>MongoDB</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>ClickHouse</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Docker</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>AWS Bedrock</h3>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">ML, Android &amp; Tools</h2>
+            <div class="article-container">
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>TensorFlow</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>OpenCV</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Kotlin</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Jetpack Compose</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Java</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>React</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>TypeScript</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>JavaScript</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>HTML &amp; CSS</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Git</h3>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="" class="icon" />
+                <h3>Postman</h3>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
     <section id="contact">
       <p class="section__text__p1">Get in Touch</p>
@@ -397,9 +438,9 @@
         <div class="nav-links-container">
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
+            <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
