@@ -66,14 +66,20 @@
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
-[data-theme="dark"] :is(.laptop .screen, .phone) {
+[data-theme="dark"] .laptop .screen {
   box-shadow: 0 0 0 1px #5a5c68, 0 24px 60px rgba(0, 0, 0, 0.5);
 }
 
+[data-theme="dark"] .phone {
+  box-shadow: 0 0 0 1px #202127, 0 0 0 3px #7d808c, 0 0 0 4px #33353f, 0 22px 44px rgba(0, 0, 0, 0.5);
+}
+
 [data-theme="dark"] .laptop::after {
-  background:
-    radial-gradient(60px 7px at 50% 0, #3a3c47 98%, transparent),
-    linear-gradient(#83858f, #565863);
+  background: linear-gradient(#83858f, #565863);
+}
+
+[data-theme="dark"] .laptop::before {
+  background: linear-gradient(#33353f, #4a4c57);
 }
 
 /* Sheets sync slideshow */

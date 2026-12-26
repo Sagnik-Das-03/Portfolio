@@ -23,7 +23,7 @@ Pick one kind of picture, or none for a small card at the bottom:
 
 | Card | Fields | Files in `assets/projects/` |
 |---|---|---|
-| Phone slideshow | `folder`, `screens` (how many) | `my-app/icon.webp`, then `my-app/1.webp`, `2.webp`... at 540 × 1088 |
+| Phone slideshow | `folder`, `screens` (how many) | `my-app/icon.webp`, then `my-app/1.webp`, `2.webp`... at 540 × 1166 |
 | Square slideshow | `folder`, `pictures` (how many) | `my-app/1.webp`, `2.webp`... at 840 × 840 |
 | One picture | `image: "my-app.png"` | `my-app.png`, square |
 
