@@ -77,24 +77,20 @@
   const root = document.querySelector("#sync-demo");
   root.innerHTML = `
     <h3>In sync with Google Sheets</h3>
-    <div class="sync-controls">
-      <div class="tabs">${slides.map((s) => `<button type="button">${s.tab}</button>`).join("")}</div>
-      <button type="button" class="sync-play"></button>
-    </div>
+    <div class="tabs">${slides.map((s) => `<button type="button">${s.tab}</button>`).join("")}</div>
     <div class="sync-stage">${slides.map(slideHtml).join("")}</div>
     <p class="note">Illustration with made-up data</p>`;
 
   const tabs = [...root.querySelectorAll(".tabs button")];
   const panels = [...root.querySelectorAll(".sync-slide")];
-  const playButton = root.querySelector(".sync-play");
   let current = 0;
-  let playing = true;
   let visible = false;
   let timer;
 
   function schedule() {
     clearTimeout(timer);
-    if (playing && visible) timer = setTimeout(() => show((current + 1) % slides.length), SECONDS_PER_SLIDE * 1000);
+    // Waits while someone is using the steps with the keyboard
+    if (visible && !root.querySelector(":focus-visible")) timer = setTimeout(() => show((current + 1) % slides.length), SECONDS_PER_SLIDE * 1000);
   }
 
   function show(index) {
@@ -104,19 +100,9 @@
     schedule();
   }
 
-  function setPlaying(on) {
-    playing = on;
-    playButton.textContent = on ? "Pause" : "Play";
-    schedule();
-  }
-
-  tabs.forEach((tab, i) =>
-    tab.addEventListener("click", () => {
-      setPlaying(false);
-      show(i);
-    })
-  );
-  playButton.addEventListener("click", () => setPlaying(!playing));
+  tabs.forEach((tab, i) => tab.addEventListener("click", () => show(i)));
+  root.addEventListener("focusin", schedule);
+  root.addEventListener("focusout", () => setTimeout(schedule));
 
   // Only runs while it is on screen
   new IntersectionObserver(([entry]) => {
@@ -125,5 +111,4 @@
   }, { threshold: 0.4 }).observe(root);
 
   show(0);
-  setPlaying(true);
 }

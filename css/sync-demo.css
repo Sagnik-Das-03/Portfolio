@@ -10,28 +10,8 @@
   font-size: clamp(1.75rem, 4vw, 2.5rem);
 }
 
-.sync-controls {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  justify-content: center;
-  margin: 1.5rem 0 2rem;
-}
-
 .sync .tabs {
-  margin: 0;
-}
-
-.sync-play {
-  background: none;
-  border: 0;
-  color: var(--link);
-  cursor: pointer;
-  font: inherit;
-  font-size: 0.95rem;
-  min-width: 3.5rem;
-  padding: 0.45rem 0;
+  margin: 1.5rem 0 2rem;
 }
 
 /* Slides share one spot and fade between each other */
