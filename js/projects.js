@@ -105,12 +105,4 @@ const PROJECTS = [
     pictures: 6,
     github: "https://github.com/Sagnik-Das-03/HandwrittenDigitsRecognitionAPI",
   },
-  {
-    title: "ASDATA",
-    summary: "Education website built with HTML, CSS and JavaScript",
-    folder: "asdata",
-    pictures: 4,
-    github: "https://github.com/Sagnik-Das-03/ASDATA",
-    demo: "https://sagnik-das-03.github.io/ASDATA/Home/homepage.html",
-  },
 ];
