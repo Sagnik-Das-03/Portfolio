@@ -171,6 +171,13 @@
   font-weight: 600;
 }
 
+.group-title {
+  font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+  letter-spacing: -0.03em;
+  margin: 4.5rem 0 1.75rem;
+  text-align: center;
+}
+
 .grid {
   display: grid;
   gap: 1.25rem;
@@ -180,13 +187,13 @@
 
 /* A card alone in the last row sits in the middle */
 @media (min-width: 1001px) {
-  #projects-main .tile:last-child:nth-child(3n + 1) {
+  .grid:not(.grid-small) .tile:last-child:nth-child(3n + 1) {
     grid-column: 2;
   }
 }
 
 @media (min-width: 601px) and (max-width: 1000px) {
-  #projects-main .tile:last-child:nth-child(odd) {
+  .grid:not(.grid-small) .tile:last-child:nth-child(odd) {
     grid-column: 1 / -1;
     justify-self: center;
     width: calc(50% - 0.625rem);

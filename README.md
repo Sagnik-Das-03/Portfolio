@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browse
 
 ## Add a project
 
-Copy an entry in `js/projects.js` and fill it in:
+Copy an entry in its group in `js/projects.js` and fill it in:
 
 ```js
 {
@@ -19,7 +19,7 @@ Copy an entry in `js/projects.js` and fill it in:
 },
 ```
 
-Pick one kind of picture, or none for a small card at the bottom:
+Pick one kind of picture, or none for a small card at the bottom of the group:
 
 | Card | Fields | Files in `assets/projects/` |
 |---|---|---|

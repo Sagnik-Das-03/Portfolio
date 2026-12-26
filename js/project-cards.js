@@ -71,5 +71,20 @@ function projectCard(project, index) {
 }
 
 const isLarge = (project) => project.image || project.screens || project.pictures;
-document.querySelector("#projects-main").append(...PROJECTS.filter(isLarge).map(projectCard));
-document.querySelector("#projects-more").append(...PROJECTS.filter((p) => !isLarge(p)).map(projectCard));
+
+function projectGrid(projects, className) {
+  const grid = document.createElement("div");
+  grid.className = className;
+  grid.append(...projects.map(projectCard));
+  return grid;
+}
+
+for (const { name, projects } of PROJECT_GROUPS) {
+  const heading = document.createElement("h3");
+  heading.className = "group-title reveal";
+  heading.textContent = name;
+  const small = projects.filter((project) => !isLarge(project));
+  const group = document.querySelector("#project-groups");
+  group.append(heading, projectGrid(projects.filter(isLarge), "grid"));
+  if (small.length) group.append(projectGrid(small, "grid grid-small"));
+}
